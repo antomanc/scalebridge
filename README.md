@@ -76,8 +76,8 @@ Everything is configured in [`config.example.yaml`](config.example.yaml).
 
 **How do I get my Xiaomi Mi Scale weight into Garmin Connect automatically?**
 Run scalebridge on any always-on Linux machine with Bluetooth near the scale (Raspberry Pi,
-NAS, home server). Step on the scale and the weigh-in appears in Garmin Connect a few seconds
-later, then syncs to your watch or Edge like any other weight entry.
+NAS, home server). Step on the scale and the weigh-in is uploaded to Garmin Connect, where it shows
+up next to any weight you entered by hand.
 
 **Do I need Zepp Life (Mi Fit) or my phone?**
 No. The scale broadcasts its reading over Bluetooth; scalebridge listens for it. No pairing, no
